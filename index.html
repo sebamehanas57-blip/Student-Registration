@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Portal</title>
+</head>
+
+<body bgcolor="#F2F3FA">
+
+<center>
+
+    <br><br>
+
+    <table width="85%" bgcolor="#171B46" cellpadding="25">
+        <tr>
+            <td align="center">
+                <font color="white" size="6">
+                    <b>🎓 NOVA UNIVERSITY</b>
+                </font>
+                <br><br>
+                <font color="#D6D5FF" size="4">
+                    STUDENT ADMISSION PORTAL
+                </font>
+                <br><br>
+                <font color="white" size="3">
+                    Your Future Begins Here!
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <table width="85%" bgcolor="white" cellpadding="20">
+        <tr>
+            <td>
+
+                <center>
+                    <font color="#39358C" size="6">
+                        <b>STUDENT REGISTRATION</b>
+                    </font>
+
+                    <br><br>
+
+                    <font color="gray" size="3">
+                        Please complete the form below
+                        to begin your academic journey.
+                    </font>
+                </center>
+
+                <hr color="#7770C8">
+
+                <form action="#" method="post"
+                      enctype="multipart/form-data">
+
+                    <font color="#39358C" size="4">
+                        <b>01. Personal Information</b>
+                    </font>
+
+                    <br><br>
+
+                    <b>Full Name</b><br>
+                    <input type="text"
+                           name="fullname"
+                           placeholder="Enter your full name"
+                           minlength="3"
+                           required size="45">
+                    <br><br>
+
+                    <b>Email Address</b><br>
+                    <input type="email"
+                           name="email"
+                           placeholder="example@gmail.com"
+                           required size="45">
+                    <br><br>
+
+                    <b>Phone Number</b><br>
+                    <input type="tel"
+                           name="phone"
+                           placeholder="Enter phone number"
+                           pattern="[0-9]{10}"
+                           title="Enter a 10 digit phone number"
+                           required size="45">
+                    <br><br>
+
+                    <b>Date of Birth</b><br>
+                    <input type="date"
+                           name="dob"
+                           required>
+                    <br><br>
+
+                    <b>Gender</b><br>
+                    <input type="radio" name="gender"
+                           value="Male" required> Male
+
+                    <input type="radio" name="gender"
+                           value="Female"> Female
+
+                    <input type="radio" name="gender"
+                           value="Other"> Other
+
+                    <br><br>
+
+                    <hr color="#DDDAF5">
+
+                    <font color="#39358C" size="4">
+                        <b>02. Academic Information</b>
+                    </font>
+
+                    <br><br>
+
+                    <b>Select Department</b><br>
+
+                    <select name="department" required>
+                        <option value="">-- Choose Department --</option>
+                        <option>Computer Science</option>
+                        <option>Information Technology</option>
+                        <option>Electronics</option>
+                        <option>Commerce</option>
+                        <option>Business Administration</option>
+                        <option>Mathematics</option>
+                    </select>
+
+                    <br><br>
+
+                    <b>Skills & Interests</b><br>
+
+                    <input type="checkbox" name="skills"
+                           value="Programming"> Programming
+
+                    <input type="checkbox" name="skills"
+                           value="Web Design"> Web Design
+
+                    <input type="checkbox" name="skills"
+                           value="Communication"> Communication
+
+                    <input type="checkbox" name="skills"
+                           value="Leadership"> Leadership
+
+                    <input type="checkbox" name="skills"
+                           value="Creativity"> Creativity
+
+                    <br><br>
+
+                    <hr color="#DDDAF5">
+
+                    <font color="#39358C" size="4">
+                        <b>03. Additional Details</b>
+                    </font>
+
+                    <br><br>
+
+                    <b>Residential Address</b><br>
+
+                    <textarea name="address"
+                              rows="5" cols="45"
+                              placeholder="Enter your full address"
+                              minlength="10"
+                              required></textarea>
+
+                    <br><br>
+
+                    <b>Upload Profile Photo</b><br>
+                    <input type="file"
+                           name="photo"
+                           accept="image/*"
+                           required>
+
+                    <br><br>
+
+                    <hr color="#DDDAF5">
+
+                    <font color="#39358C" size="4">
+                        <b>04. Account Security</b>
+                    </font>
+
+                    <br><br>
+
+                    <b>Create Password</b><br>
+
+                    <input type="password"
+                           name="password"
+                           placeholder="Create password"
+                           minlength="8"
+                           required size="35">
+
+                    <br><br>
+
+                    <b>Confirm Password</b><br>
+
+                    <input type="password"
+                           name="confirm_password"
+                           placeholder="Confirm password"
+                           minlength="8"
+                           required size="35">
+
+                    <br><br>
+
+                    <hr color="#DDDAF5">
+
+                    <center>
+
+                        <input type="submit"
+                               value="SUBMIT REGISTRATION">
+
+                        &nbsp;&nbsp;
+
+                        <input type="reset"
+                               value="RESET FORM">
+
+                        <br><br>
+
+                        <font color="gray" size="2">
+                            © 2026 NOVA UNIVERSITY |
+                            All Rights Reserved
+                        </font>
+
+                    </center>
+
+                </form>
+
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+</center>
+
+</body>
+</html>
